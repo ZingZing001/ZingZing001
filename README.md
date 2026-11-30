@@ -1,148 +1,65 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=6AD3F7&width=500&lines=Hey+I'm+Johnson+Zhang+👋;)](https://git.io/typing-svg)
-### Software Engineer · AI & Automation Specialist · Full‑Stack Developer
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/runjiazhangnz)
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=flat&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/27057568)
-![](https://komarev.com/ghpvc/?username=ZingZing001)
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23000000.svg?style=flat&logo=github&logoColor=white)](https://zingzing001.github.io/PersonalWebsite-V2/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:runjiahzhang.nz@gmail.com)
----
-
-## 🧠 About Me
-
-```yaml
-Name     : Johnson Zhang
-Role     : Ultimate‑year Software Engineering Student @ University of Auckland
-Focus    : AI Agent Development · Business Automation · Full-Stack Engineering
-Currently: Graduate Software Engineer @ EROAD — Building Copilot Agents & Power Automate Flows, Backend development
-Open To  : Collaborations, Internships, and Innovative Projects
-```
-
-> _"I don't just build things that work—I build things that matter."_
-
----
-
-## 💼 Industry Experience
-
-### 🏢 AI & Software Engineer Intern — EROAD *(Nov 2024 – Present)*
-
-> EROAD is a fast-growing fleet management SaaS company. As an AI & Software Engineer Intern, I worked across two major streams:
-
-**🤖 AI Agent Development (Microsoft Copilot)**
-- Attended seminars and conferences on **Microsoft Copilot** and the **AI Agent ecosystem**
-- Applied **Requirements Engineering** to scope, design, and ship AI Agents for internal departments:
-  - **Enterprise System Agent** — Automated workflows for the Enterprise Systems team
-  - **Email Manager Agent** — Intelligent email management assistant for internal use
-  - **Employee Travel Agent** — Streamlined travel request and management flows
-- Followed a full engineering lifecycle: `Requirements → MVP → Feedback Loop → MLP`
-
-**⚙️ Billing Automation (P1 Critical Issue)**
-- Mobilised to address a **Production Incident** involving corrupted billing data impacting customer integrity
-- Built an **Automated Remediation Architecture** using **Power Automate** and **Snowflake SQL**:
-  - Intelligent SQL scanning across Assets, Contracts, and Subscriptions to detect failure patterns
-  - Context-aware triage logic
-  - Closed-loop error logging back to Snowflake for full auditability
-- Gained real-world perspective on how **system architecture** impacts business operations and customer trust
-
----
-
-## 🛠 Tech Stack
-
-**Languages**
-
-![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=flat&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat&logo=typescript&logoColor=white)
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white)
-
-**Frameworks & Libraries**
-
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat&logo=react&logoColor=%2361DAFB)
-![.Net](https://img.shields.io/badge/.NET-5C2D91?style=flat&logo=.net&logoColor=white)
-
-**AI & Automation**
-
-![Microsoft Copilot](https://img.shields.io/badge/Microsoft%20Copilot-0078D4?style=flat&logo=microsoft&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat&logo=microsoft&logoColor=white)
-![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=flat&logo=salesforce&logoColor=white)
-
-**Cloud & DevOps**
-
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=flat&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white)
-
-**Databases & Tools**
-
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=flat&logo=powershell&logoColor=white)
-
----
-
-## ⭐ Featured Projects
-
-### 🌟 Open Source
-
-| Project | Stars | Description |
-|---------|------:|-------------|
-| [**WaterMarkRemovalTool**](https://github.com/ZingZing001/WaterMarkRemovalTool) | ⭐ **71** | Cross‑platform Python tool that removes watermarks from PDF and Word documents. Supports batch processing and custom removal modes. **7 forks** from the community. |
-
-### 💼 Personal & Academic
-
-| Project | Stack | Description |
-|---------|-------|-------------|
-| [**GuessWhosTheThief**](https://github.com/ZingZing001/GuessWhosTheThief) | Java · JavaFX | An AI-driven mystery detective game. Investigate suspects, gather clues, and solve puzzles using intelligent dialogue systems. |
-| [**javascript-amazon-project**](https://github.com/ZingZing001/javascript-amazon-project) | JavaScript · HTML · CSS | Full e‑commerce web app with dynamic search, product browsing, and interactive cart. [Live Demo →](https://zingzing001.github.io/javascript-amazon-project/) |
-| [**PersonalWebsite-V2**](https://github.com/ZingZing001/PersonalWebsite-V2) | React | Modern, responsive personal portfolio. [Live Demo →](https://zingzing001.github.io/PersonalWebsite-V2/) |
-| [**se310-plateful**](https://github.com/UOA-DCML/se310-plateful) | React · JavaScript | Smart restaurant finder built collaboratively at UoA. [Live Demo →](https://uoa-dcml.github.io/se310-plateful/) |
-| [**G9_CanvasPlus**](https://github.com/SOFTENG-310-canvas-plus/G9_CanvasPlus) | JavaScript | AI-powered student dashboard that syncs Canvas tasks with personal calendars into a smart homepage. |
-
----
-
-## 📚 Currently Levelling Up
-
-```
-🤖  AI Agent Architecture & MCP (Model Context Protocol)
-⚡  Power Automate & Business Process Automation
-🧮  Advanced Data Structures & Algorithms
-☁️  Azure Cloud & SQL Database Design
-🌐  Scalable .NET & Full-Stack React Patterns
-```
-
----
-
-## 📈 GitHub Stats
-<div align="center">
-  
-  ![](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ZingZing001&theme=2077)
-  ![](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ZingZing001&theme=2077)
-  ![](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZingZing001&theme=2077)
-  
-</div>
-
---- 
-
-## 🤝 Let's Connect
-
-I'm always open to collaborating on interesting projects, discussing AI and automation, or just having a chat about tech.
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/runjiazhangnz)
-[![Stack Overflow](https://img.shields.io/badge/-Stackoverflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white)](https://stackoverflow.com/users/27057568)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:runjiahzhang.nz@gmail.com)
-
-<a href="https://stackoverflow.com/users/27057568/zingzing">
-  <img src="https://stackoverflow.com/users/flair/27057568.png?theme=clean" width="208" height="58" alt="Stack Overflow profile"/>
+<a href="https://zingzing001.github.io/PersonalWebsite-V2/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+    <img src="assets/banner-light.png" alt="Johnson Zhang. Graduate Software Engineer at EROAD, final-year Software Engineering at the University of Auckland. A career timeline traced like a recorder: Iking Tech, University of Auckland, EROAD and AUSS." width="100%" />
+  </picture>
 </a>
 
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-1a1f24?style=flat&logo=githubpages&logoColor=white)](https://zingzing001.github.io/PersonalWebsite-V2/)
+[![Ask Virtual Johnson](https://img.shields.io/badge/Ask_Virtual_Johnson-1f5f63?style=flat&logo=openai&logoColor=white)](https://zingzing001.github.io/PersonalWebsite-V2/ask-me)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/runjiazhangnz/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:runjiazhang.nz@gmail.com)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-FE7A16?style=flat&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/27057568)
+![Profile views](https://komarev.com/ghpvc/?username=ZingZing001&color=1a1f24&style=flat)
 
----
+I learn how a system is built before I change it, then use AI tooling to move faster, and I stay close to the people the software is for.
 
+## Work
+
+**Graduate Software Engineer · EROAD** · *Feb 2026 – present*
+- Delivered, end to end, the API endpoint that receives in-vehicle device telemetry for EROAD's crash-detection project: protobuf data contract agreed with the firmware team, a Java endpoint, and PostgreSQL storage. Rolled out to all Asia-Pacific customers behind a per-customer feature toggle, with 99.9% line coverage.
+- Load-tested and right-sized the service for performance and cost, moving to compute-optimised servers with CPU-based autoscaling and ARM (Graviton) database instances, and upgraded the engine to PostgreSQL 14.22.
+- Earlier, on the Tax team: built a weekly reconciliation export for road-tax (RUC) direct debits, with safe, re-runnable migration and validation scripts.
+
+**Software Engineering Intern (AI & Business) · EROAD** · *Nov 2025 – Feb 2026*
+- Owned ~12 data-quality projects across Salesforce (CRM) and Dynamics 365 (ERP), and built an AI order-monitoring agent that reads Snowflake through MCP and raises Microsoft Teams alerts and tickets.
+
+**Product Owner & Project Manager · Auckland University Strength Society** · *Feb 2026 – present*
+- Lead the student team building [MyAUSS](https://github.com/ProjectAuss2026/Myauss), the club's membership, events and QR check-in platform, now live.
+
+**Graduate Teaching Assistant · University of Auckland** · *Dec 2024 – present*
+- ENGGEN 299 Workshop Practice. Promoted from Step I (2024) to Step II (2025) and Step III (2026).
+
+## Projects
+
+| Project | Stack | What it is |
+|---|---|---|
+| [**MyAUSS**](https://github.com/ProjectAuss2026/Myauss) | React · TypeScript · Express · Prisma · PostgreSQL · Stripe | Member platform for the Auckland University Strength Society: sign-up, payments, RSVPs and a QR check-in scanner that works without signal. [Live site →](https://auss-backend-production.up.railway.app/) |
+| [**PersonalWebsite-V2**](https://github.com/ZingZing001/PersonalWebsite-V2) | React · Vite · Tailwind · Cloudflare Workers | My portfolio, with *Virtual Johnson*: a RAG chatbot that answers questions about my work. [Live site →](https://zingzing001.github.io/PersonalWebsite-V2/) |
+| [**WaterMarkRemovalTool**](https://github.com/ZingZing001/WaterMarkRemovalTool) ![Stars](https://img.shields.io/github/stars/ZingZing001/WaterMarkRemovalTool?style=flat&color=1a1f24) | Python · PyQt5 · PyMuPDF | Cross-platform batch watermark removal for PDFs, images and Word documents. |
+| [**chud**](https://github.com/ZingZing001/chud) | Rust | A terminal app for running Claude Code and Copilot CLI sessions side by side. |
+| [**GuessWhosTheThief**](https://github.com/ZingZing001/GuessWhosTheThief) | Java · JavaFX · OpenAI API | An investigation game with AI-driven suspect dialogue. |
+| [**se310-plateful**](https://github.com/UOA-DCML/se310-plateful) | React · Express · MongoDB | Restaurant discovery app built as a team at UoA. [Live site →](https://uoa-dcml.github.io/se310-plateful/) |
+
+## Toolkit
+
+- **Languages & frameworks:** Java · Kotlin · TypeScript · JavaScript · Python · C · SQL · Spring Boot · Node.js · React · Protocol Buffers
+- **Cloud & infrastructure:** AWS (EC2, RDS, Kinesis, CloudFormation, CloudWatch) · Docker · Cloudflare Workers · GitHub Actions
+- **Data:** PostgreSQL · DynamoDB · Snowflake · Salesforce · Dynamics 365
+- **AI / LLM tooling:** Model Context Protocol (MCP) servers · AI agents · Microsoft Copilot Studio · RAG
+
+## Off the clock
+
+National-level powerlifter aiming for world class: squat 197.5 kg, bench 175 kg, deadlift 245 kg (617.5 kg total). Also a 2nd Dan black belt and Level 10 piano.
+
+<details>
+<summary><b>GitHub stats</b></summary>
+<br />
 <div align="center">
 
-_If you enjoy my work, feel free to ⭐ a repository and reach out. Always looking for new challenges!_
+![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ZingZing001&theme=2077)
+![Repos per language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ZingZing001&theme=2077)
+![Most commit language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ZingZing001&theme=2077)
 
 </div>
+</details>
