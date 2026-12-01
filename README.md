@@ -30,6 +30,11 @@ I learn how a system is built before I change it, then use AI tooling to move fa
 **Graduate Teaching Assistant · University of Auckland** · *Dec 2024 – present*
 - ENGGEN 299 Workshop Practice. Promoted from Step I (2024) to Step II (2025) and Step III (2026).
 
+## Education
+
+**BE (Hons) Software Engineering · University of Auckland** · *2023 – 2026*
+- Honours GPA **7.7 / 9**, in the First Class range (provisional until my final-year research project is graded).
+
 ## Projects
 
 | Project | Stack | What it is |
